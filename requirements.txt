@@ -1,0 +1,9 @@
+SpeechRecognition
+pyttsx3
+pywhatkit
+pandas
+openpyxl
+psutil
+pyaudio
+flask
+requests

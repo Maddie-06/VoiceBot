@@ -1,0 +1,14 @@
+{
+  "chrome": {
+    "path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "process_name": "chrome.exe"
+  },
+  "notepad": {
+    "path": "C:\\Windows\\System32\\notepad.exe",
+    "process_name": "notepad.exe"
+  },
+  "vscode": {
+    "path": "C:\\Users\\Public\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+    "process_name": "Code.exe"
+  }
+}
